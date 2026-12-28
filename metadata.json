@@ -1,0 +1,6 @@
+{
+  "name": "FREE FIRE NEPAL",
+  "description": "3D third-person tactical battle royale and shooter set across authentic Nepal landmarks with dynamic Himalayan weather, customizable HUD editor, Clash Squad, and Training Ground.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
